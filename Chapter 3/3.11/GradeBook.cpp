@@ -2,8 +2,17 @@
 #include <iostream>
 #include "GradeBook.h"
 
-GradeBook::GradeBook(std::string name){
-    setCourseName(name);
+GradeBook::GradeBook(std::string courseName,std::string teacherName){
+    setCourseName(courseName);
+    setTeacherName(teacherName);
+}
+
+void GradeBook::setTeacherName(std::string name){
+    teacherName = name;
+}
+
+std::string  GradeBook::getTeacherName() const{
+    return teacherName;
 }
 
 void GradeBook::setCourseName(std::string name){
@@ -23,4 +32,5 @@ std::string GradeBook::getCourseName() const{
 void GradeBook::displayMessage() const{
     std::cout << "Welcome to the Grade Book for\n" << getCourseName() << "!"
     << std::endl;
+    std::cout << "This course is presented by " << getTeacherName() << std::endl;
 }
