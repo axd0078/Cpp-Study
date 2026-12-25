@@ -22,7 +22,7 @@ int main() {
 
     // 1. 构造器正确保存姓名和月薪
     {
-        Employee e("Zhang", "San", 5000);
+        Employee e{"Zhang", "San", 5000};
         check("构造器: firstName = Zhang", e.getFirstName() == "Zhang");
         check("构造器: lastName = San", e.getLastName() == "San");
         check("构造器: salary = 5000", e.getSalary() == 5000);
